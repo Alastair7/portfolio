@@ -1,11 +1,18 @@
+import { Outlet } from "@tanstack/react-router"
+import "./RootLayout.css"
+import hamburgerIcon from "../../assets/icons/hamburger.svg"
 
-const RootLayout = ({ children }) => {
+const RootLayout = () => {
   return (
     <div>
-      <h1>Alexandru Ban</h1>
-      <h2>Software Engineer</h2>
-      <main>{children}</main>
-    </div>
+      <header className="header">
+        <h1 className="header__title">Alexandru Ban</h1>
+        <img className="header__menu-icon" src={hamburgerIcon} />
+      </header>
+
+
+      <Outlet />
+    </div >
   )
 }
 

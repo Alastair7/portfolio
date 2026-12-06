@@ -4,11 +4,21 @@
 	padding: 1rem;
 }
 
+
 .header__title {
 	font-size: clamp(1rem, 5vw, 3rem);
 }
 
+
 .header__menu-icon {
 	width: 24px;
 	height: auto;
+
+	@media (min-width: 430px) {
+		width: 32px;
+	}
+
+	@media (min-width: 1000px) {
+		width: 42px;
+	}
 }

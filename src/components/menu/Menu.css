@@ -1,0 +1,9 @@
+menu {
+	border: 1px solid black;
+	position: absolute;
+	right: 0;
+}
+
+.menu__item {
+	display: flex;
+}

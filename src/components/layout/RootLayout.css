@@ -10,6 +10,10 @@
 }
 
 
+.header__menu-dropdown {
+	position: relative;
+}
+
 .header__menu-icon {
 	width: 24px;
 	height: auto;

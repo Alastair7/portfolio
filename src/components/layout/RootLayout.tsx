@@ -12,7 +12,7 @@ const RootLayout = () => {
       <header className="header">
         <h1 className="header__title">Alexandru Ban</h1>
         <div className="header__menu-dropdown">
-          <button>
+          <button className="header__dropdown-button">
             <img className="header__menu-icon" src={hamburgerIcon} onClick={() => setIsMenuVisible(!isMenuVisible)} />
           </button>
           {isMenuVisible && <Menu />}

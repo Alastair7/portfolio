@@ -1,0 +1,21 @@
+.page__title {
+	font-size: 1.5em;
+	text-align: center;
+}
+
+.page__textarea {
+	font-family: Inter, system-ui, sans-serif;
+	font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+	text-wrap: pretty;
+	overflow-wrap: break-word;
+	padding: 1rem;
+	line-height: 1.85;
+	letter-spacing: 0.01em;
+}
+
+.textarea__paragraph {
+	margin: 0 auto;
+	margin-top: 0 0 1.5em;
+	max-width: 65ch;
+	margin-bottom: 1.5em;
+}

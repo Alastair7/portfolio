@@ -2,13 +2,13 @@
 	display: flex;
 	justify-content: space-between;
 	padding: 1rem;
+	margin-bottom: 0.5rem;
+	border-bottom: 1px solid black;
 }
-
 
 .header__title {
 	font-size: clamp(1rem, 5vw, 3rem);
 }
-
 
 .header__menu-dropdown {
 	position: relative;
@@ -20,7 +20,6 @@
 	border: none;
 	cursor: pointer;
 }
-
 
 .header__menu-icon {
 	width: 24px;

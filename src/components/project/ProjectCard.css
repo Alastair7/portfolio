@@ -1,0 +1,39 @@
+.project {
+  border: 1px solid black;
+  width: 250px;
+  height: 250px;
+  box-shadow: 10px 5px 20px darkgray;
+}
+
+.project__description {
+  padding: 0.5rem;
+  border-bottom: 1px solid black;
+}
+
+.hero__image {
+  background-image: url("https://placehold.co/250x150?");
+
+  height: 25%;
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.hero__text {
+  position: absolute;
+  font-size: 1.2em;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.stack {
+  display: flex;
+}
+
+.stack__item {
+  width: 2.5em;
+}

@@ -1,31 +1,30 @@
-import { StrictMode } from 'react'
-import './index.css'
-
-import { RouterProvider, createRouter } from '@tanstack/react-router'
-import ReactDOM from 'react-dom/client'
-import { routeTree } from './routeTree.gen'
+import { createRouter, RouterProvider } from "@tanstack/react-router";
+import { StrictMode } from "react";
+import "./index.css";
+import ReactDOM from "react-dom/client";
+import { routeTree } from "./routeTree.gen";
 
 const router = createRouter({
   routeTree,
-  defaultPreload: 'intent',
+  defaultPreload: "intent",
   defaultStaleTime: 5000,
-  scrollRestoration: true
-})
+  scrollRestoration: true,
+});
 
-declare module '@tanstack/react-router' {
+declare module "@tanstack/react-router" {
   interface Register {
-    router: typeof router
+    router: typeof router;
   }
 }
 
-const rootElement = document.getElementById('root')!
+const rootElement = document.getElementById("root")!;
 
 if (!rootElement.innerHTML) {
-  const root = ReactDOM.createRoot(rootElement)
+  const root = ReactDOM.createRoot(rootElement);
+
   root.render(
     <StrictMode>
-      <RouterProvider router={router}>
-      </RouterProvider>
-    </StrictMode>
-  )
+      <RouterProvider router={router}></RouterProvider>
+    </StrictMode>,
+  );
 }

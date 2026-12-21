@@ -1,0 +1,34 @@
+[
+	{
+		"id": 1,
+		"title": "Notes Improver",
+		"description": "CLI tool that converts .txt notes into structured markdown files using a LLM model.",
+		"stack": ["python"],
+		"imageSource": "",
+		"createdAt": "2026-09-16T00:00:00.00Z"
+	},
+	{
+		"id": 2,
+		"title": "GGTime",
+		"description": "Mobile app that recommends videogames based on user preferences and weekly free time.",
+		"stack": ["go", "reactnative", "typescript", "postgresql"],
+		"imageSource": "",
+		"createdAt": "2026-09-16T00:00:00.00Z"
+	},
+	{
+		"id": 3,
+		"title": "LibCrypt",
+		"description": "TUI tool that identifies and executes Python scripts built with the Click library.",
+		"stack": ["python"],
+		"imageSource": "",
+		"createdAt": "2026-09-16T00:00:00.00Z"
+	},
+	{
+		"id": 4,
+		"title": "Gonverter",
+		"description": "WebApp that converts images into PDF documents.",
+		"stack": ["go", "react", "typescript"],
+		"imageSource": "",
+		"createdAt": "2026-09-16T00:00:00.00Z"
+	}
+]

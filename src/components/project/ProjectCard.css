@@ -1,8 +1,12 @@
 .project {
-  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
   width: 250px;
   height: 250px;
   box-shadow: 10px 5px 20px darkgray;
+  border-radius: 10px;
 }
 
 .project__description {
@@ -11,9 +15,10 @@
 }
 
 .hero__image {
-  background-image: url("https://placehold.co/250x150?");
+  /* background-image: url("https://placehold.co/250x150?");*/
+  background-color: gray;
 
-  height: 25%;
+  height: 35%;
 
   background-position: center;
   background-repeat: no-repeat;
@@ -22,6 +27,7 @@
 }
 
 .hero__text {
+  color: white;
   position: absolute;
   font-size: 1.2em;
   text-align: center;
@@ -31,7 +37,10 @@
 }
 
 .stack {
+  gap: 1rem;
   display: flex;
+  padding: 1rem;
+  justify-content: center;
 }
 
 .stack__item {

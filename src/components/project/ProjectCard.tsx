@@ -20,8 +20,13 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
   return (
     <div className="project">
       <div className="hero__image">
-        <h1 className="hero__text">{project.title}</h1>
+        <h1 className="hero__text">
+          <a href={project.url} className="project__url">
+            {project.title}
+          </a>
+        </h1>
       </div>
+
       <p className="project__description">{project.description}</p>
 
       <div className="stack">{stack}</div>

@@ -1,5 +1,7 @@
 import type { Project } from "./models";
-import projects from "./projects.json";
+import projectsData from "./projects.json";
+
+const projects = projectsData as Project[]
 
 const PROJECT_ENDPOINTS = {
   getAll: () => "projects/",
@@ -13,11 +15,11 @@ export const projectsAPI = {
 
   getById: (id: number): Project => {
     const targetProject: Project | undefined = projects.find(
-      (p: Project) => p.id === id,
+      (p) => p.id === id,
     );
 
     if (!targetProject) {
-      throw new Error(`Project with id ${id} not found`)
+      throw new Error(`Project with id ${id} not found`);
     }
 
     return targetProject;

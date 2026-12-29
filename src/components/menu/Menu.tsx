@@ -15,6 +15,9 @@ export const Menu = ({ onClose }: MenuProps) => {
         <Link className="menu__item" to="/projects" onClick={onClose}>
           Projects
         </Link>
+        <Link className="menu__item" to="/contact" onClick={onClose}>
+          Contact
+        </Link>
       </menu>
     </div>
   );

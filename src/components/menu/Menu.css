@@ -30,6 +30,11 @@ menu {
   transition: background 150ms ease;
 }
 
+.menu__item:not(:last-child) {
+  border-bottom: 1px solid #e5e7eb;
+  ;
+}
+
 .menu__item:hover {
   background: #f3f4f6;
 }

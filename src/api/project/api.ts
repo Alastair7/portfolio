@@ -1,7 +1,7 @@
 import type { Project } from "./models";
 import projectsData from "./projects.json";
 
-const projects = projectsData as Project[]
+const projects = projectsData as Project[];
 
 const PROJECT_ENDPOINTS = {
   getAll: () => "projects/",

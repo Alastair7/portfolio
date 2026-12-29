@@ -1,35 +1,38 @@
 .header {
-	display: flex;
-	justify-content: space-between;
-	padding: 1rem;
-	margin-bottom: 0.5rem;
-	border-bottom: 1px solid black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid black;
 }
 
 .header__title {
-	font-size: clamp(1rem, 5vw, 3rem);
+  margin: 0;
+  font-size: clamp(1.25rem, 3vw, 2.5rem);
+  line-height: 1.1;
 }
 
 .header__menu-dropdown {
-	position: relative;
+  position: relative;
+  display: flex;
+  align-items: center;
 }
 
 .header__dropdown-button {
-	width: clamp(2.5rem, 4vw, 3.5rem);
-	background: none;
-	border: none;
-	cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: clamp(2.75rem, 4vw, 3.5rem);
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
 }
 
 .header__menu-icon {
-	width: 24px;
-	height: auto;
-
-	@media (min-width: 430px) {
-		width: 32px;
-	}
-
-	@media (min-width: 1000px) {
-		width: 42px;
-	}
+  height: auto;
+  width: clamp(1.5rem, 2.5vw, 2.5rem);
 }

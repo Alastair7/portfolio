@@ -12,16 +12,21 @@ const RootLayout = () => {
       <header className="header">
         <h1 className="header__title">Alexandru Ban</h1>
         <div className="header__menu-dropdown">
-          <button type="button" className="header__dropdown-button">
+          <button
+            type="button"
+            className="header__dropdown-button"
+            onClick={() => setIsMenuVisible(!isMenuVisible)}
+            onKeyUp={() => setIsMenuVisible(!isMenuVisible)}
+          >
             <img
               alt="hamburger icon"
               className="header__menu-icon"
               src={hamburgerIcon}
-              onClick={() => setIsMenuVisible(!isMenuVisible)}
-              onKeyUp={() => setIsMenuVisible(!isMenuVisible)}
             />
           </button>
-          {isMenuVisible && <Menu />}
+          {isMenuVisible && (
+            <Menu onClose={() => setIsMenuVisible(!isMenuVisible)} />
+          )}
         </div>
       </header>
 

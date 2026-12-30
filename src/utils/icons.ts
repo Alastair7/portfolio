@@ -8,6 +8,7 @@ import PostgresIcon from "../assets/icons/postgresql.svg?react";
 import PythonIcon from "../assets/icons/python.svg?react";
 import ReactIcon from "../assets/icons/react.svg?react";
 import TypescriptIcon from "../assets/icons/typescript.svg?react";
+import XIcon from "../assets/icons/x.svg?react";
 
 const icons = {
   python: PythonIcon,
@@ -19,6 +20,7 @@ const icons = {
   email: EmailIcon,
   linkedn: LinkednIcon,
   github: GithubIcon,
+  x: XIcon,
 };
 
 type IconComponent = ComponentType<SVGProps<SVGSVGElement>>;

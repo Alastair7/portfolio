@@ -11,12 +11,18 @@ export function ContactPage() {
   );
 
   return (
-    <>
+    <div className="contact__wrapper">
       <div className="contact__avatar">
         <img src={avatar} alt="robot with a happy face saluting" />
       </div>
-      <h1 className="contact__name">Alexandru Ban</h1>
-      <div className="contact__media">{socialMedias}</div>
-    </>
+      <a className="contact__email" href="mailto:alexandruban9815@gmail.com">
+        alexandruban9815@gmail.com
+      </a>
+
+      <div className="contact__social">
+        <span className="social__text"> You can also find me here</span>
+        <div className="social__media">{socialMedias}</div>
+      </div>
+    </div>
   );
 }

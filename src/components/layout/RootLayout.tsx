@@ -8,7 +8,7 @@ const RootLayout = () => {
   const [isMenuVisible, setIsMenuVisible] = useState(false);
 
   return (
-    <div>
+    <div className="root-layout">
       <header className="header">
         <h1 className="header__title">Alexandru Ban</h1>
         <div className="header__menu-dropdown">

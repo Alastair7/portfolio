@@ -11,9 +11,9 @@ export function ContactItem({ media }: ContactItemProps) {
 
   return (
     <div className="item__wrapper">
-      <a className="item__link" href={media.url}>
+      <a className="item__url" href={media.url}>
         <h1 className="item__name">{media.name}</h1>
-        <MediaIcon className="item__icon" />
+        {MediaIcon && <MediaIcon className="item__icon" />}
       </a>
     </div>
   );

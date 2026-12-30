@@ -1,4 +1,4 @@
-import type { IconKey } from "../../utils/icons";
+import type { IconKey } from "../utils/icons";
 
 export interface Project {
   id: number;

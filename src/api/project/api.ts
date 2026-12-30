@@ -1,4 +1,4 @@
-import type { Project } from "./models";
+import type { Project } from "../../models/project";
 import projectsData from "./projects.json";
 
 const projects = projectsData as Project[];

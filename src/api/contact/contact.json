@@ -1,0 +1,26 @@
+[
+	{
+		"id": 1,
+		"name": "Email",
+		"url": "alexandruban9815@gmail.com",
+		"iconKey": "email"
+	},
+	{
+		"id": 2,
+		"name": "Linkedn",
+		"url": "https://www.linkedin.com/in/alexandru-ban",
+		"iconKey": "linkedn"
+	},
+	{
+		"id": 3,
+		"name": "X",
+		"url": "",
+		"iconKey": "x"
+	},
+	{
+		"id": 4,
+		"name": "GitHub",
+		"url": "https://github.com/Alastair7",
+		"iconKey": "github"
+	}
+]

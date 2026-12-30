@@ -1,5 +1,5 @@
 import "./ProjectCard.css";
-import type { Project } from "../../api/project/models";
+import type { Project } from "../../models/project";
 import { getIconByKey } from "../../utils/icons";
 
 interface ProjectCardProps {
